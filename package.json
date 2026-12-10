@@ -37,7 +37,7 @@
   ],
   "license": "MIT",
   "name": "ts-result-comparison",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.28.0",
   "private": true,
   "repository": {
     "type": "git",
