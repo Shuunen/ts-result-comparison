@@ -11,18 +11,18 @@
   },
   "description": "Comparison of different TypeScript result pattern libraries",
   "devDependencies": {
-    "@tsconfig/strictest": "~2.0.8",
-    "@types/bun": "~1.4.4",
-    "@vitest/coverage-v8": "~5.1.0",
-    "bun": "~1.4.4",
-    "knip": "~6.45.0",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "~7.0.2006",
-    "repo-check": "2.0.0-rc.1",
-    "turbo": "~2.11.10",
+    "@tsconfig/strictest": "~2.0.9",
+    "@types/bun": "~1.4.5",
+    "@vitest/coverage-v8": "~5.1.2",
+    "bun": "~1.4.5",
+    "knip": "~6.54.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "~7.0.2009",
+    "repo-check": "2.0.0",
+    "turbo": "~2.11.14",
     "typescript": "~7.0.2",
-    "vitest": "~5.1.0"
+    "vitest": "~5.1.2"
   },
   "files": [
     "dist"
