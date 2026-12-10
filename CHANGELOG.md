@@ -6,6 +6,8 @@ All notable changes to this project are documented here.
 
 ### Changed
 
+- Update the dependencies, pnpm to 12.28.0, Node to 26.15.0 and `actions/checkout` to v7
+- Put a hyphen before the `@param` descriptions, as the new oxlint rule asks
 - Add a VS Code colour scheme to tell this project window apart
 - Add the repo-check schema to its config and drop the author fields it no longer needs
 - Move `@types/bun` to the dev dependencies
